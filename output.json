@@ -1,0 +1,375 @@
+{
+  "sets": [
+    {
+      "setId": "T",
+      "documents": [
+        {
+          "fileName": "Take Home Document 1.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, a auctor libero facilisis id. \nDonec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna sed malesuada varius, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nInteger feugiat, augue ut hendrerit consequat, est libero volutpat justo, a scelerisque neque \nlorem nec arcu. Vestibulum euismod, risus vitae imperdiet imperdiet, velit nunc facilisis ipsum, id \ntincidunt urna lorem vel orci. Praesent tincidunt luctus massa, id imperdiet eros euismod sit \namet. Phasellus posuere sapien sed eros suscipit porttitor. Sed a sollicitudin elit. Vivamus \nultrices, massa non consectetur consequat, urna lorem volutpat risus, et bibendum lorem turpis \nid metus."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nPraesent fermentum augue eros, id sollicitudin justo pellentesque at. Sed condimentum felis ac \nmi facilisis, at feugiat lorem bibendum. Aenean rhoncus, nunc nec rutrum malesuada, leo lorem \npellentesque elit, vitae ullamcorper leo libero non tortor. Duis a nibh sed sapien lacinia interdum. \nNam sit amet malesuada velit, eget gravida turpis. Nulla facilisi. Integer vitae ex a elit pulvinar \nposuere nec ac mauris."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        },
+        {
+          "fileName": "Take Home Document 2.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, a auctor libero facilisis id. \nDonec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna sed malesuada varius, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nInteger feugiat, augue ut hendrerit consequat, est libero volutpat justo, a scelerisque neque \nlorem nec arcu. Vestibulum euismod, risus vitae imperdiet imperdiet, velit nunc facilisis ipsum, id \ntincidunt urna lorem vel orci. Praesent tincidunt luctus massa, id imperdiet eros euismod sit \namet. Phasellus posuere sapien sed eros suscipit porttitor. Sed a sollicitudin elit. Vivamus \nultrices, massa non consectetur consequat, urna lorem volutpat risus, et bibendum lorem turpis \nid metus."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nPraesent fermentum augue eros, id sollicitudin justo pellentesque at. Sed condimentum felis ac \nmi facilisis, at feugiat lorem bibendum. Aenean rhoncus, nunc nec rutrum malesuada, leo lorem \npellentesque elit, vitae ullamcorper leo libero non tortor. Duis a nibh sed sapien lacinia interdum. \nNam sit amet malesuada velit, eget gravida turpis. Nulla facilisi. Integer vitae ex a elit pulvinar \nposuere nec ac mauris."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        },
+        {
+          "fileName": "Take Home Document 3.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nhendrerit luctus, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus sed. Cras imperdiet volutpat leo, a auctor libero facilisis \nid. Donec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus vel lacus est."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl ex dignissim, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eros eleifend cursus a. Cras volutpat leo imperdiet, a auctor libero facilisis id. \nDonec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        },
+        {
+          "fileName": "Take Home Document 4.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Enum volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris abri ex dignissim, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eros eleifend cursus a. Cras volutpat leo imperdiet, a auctor libero facilisis id. \nDonec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        },
+        {
+          "fileName": "Take Home Document 5.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Sed sed risus id libero \nmollis ultricies. In hac habitasse platea dictumst. Vivamus consectetur, magna non dictum \ntempus, arcu risus volutpat justo, sed dignissim erat libero vel mauris. Aliquam id hendrerit nibh, \nvel elementum massa. Integer sagittis, tortor a interdum sagittis, orci dui scelerisque orci, at \nrhoncus mauris erat vitae nisi."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel fermentum velit. Integer \ncommodo, arcu dignissim congue consequat, diam ante tempus odio, id lobortis orci nunc ut mi. \nFusce vel urna eget nisl maximus cursus. Proin suscipit, nibh id vulputate bibendum, enim \nlectus tempus nibh, vitae dictum odio risus vitae dolor. Sed non dolor urna. Suspendisse vitae \naugue faucibus, laoreet velit vitae, commodo justo."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam hendrerit, nisl sit amet porta \nultrices, risus urna porttitor enim, at aliquam massa velit sed orci. Nunc venenatis diam vitae \nlibero tincidunt, in mattis nisl laoreet. Pellentesque suscipit, enim a gravida sollicitudin, risus \ntellus accumsan nibh, vitae interdum arcu felis quis augue. Donec a ipsum eget lacus vulputate \npharetra. Cras ac massa orci. Suspendisse vel velit vitae felis viverra placerat."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        },
+        {
+          "fileName": "Take Home Document 6.pdf",
+          "revisionDate": "2025-11-25",
+          "revisionNumber": "001",
+          "paragraphs": [
+            {
+              "title": "Paragraph 1",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Sed sed risus id libero \nmollis ultricies. In hac habitasse platea dictumst. Vivamus consectetur, magna non dictum \ntempus, arcu risus volutpat justo, sed dignissim erat libero vel mauris. Aliquam id hendrerit nibh, \nvel elementum massa. Integer sagittis, tortor a interdum sagittis, orci dui scelerisque orci, at \nrhoncus mauris erat vitae nisi."
+            },
+            {
+              "title": "Paragraph 2",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel fermentum velit. Integer \ncommodo, arcu dignissim congue consequat, diam ante tempus odio, id lobortis orci nunc ut mi. \nFusce vel urna eget nisl maximus cursus. Proin suscipit, nibh id vulputate bibendum, enim \nlectus tempus nibh, vitae dictum odio risus vitae dolor. Sed non dolor urna. Suspendisse vitae \naugue faucibus, laoreet velit vitae, commodo justo."
+            },
+            {
+              "title": "Paragraph 3",
+              "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam hendrerit, nisl sit amet porta \nultrices, risus urna porttitor enim, at aliquam massa velit sed orci. Nunc venenatis diam vitae \nlibero tincidunt, in mattis nisl laoreet. Pellentesque suscipit, enim a gravida sollicitudin, risus \ntellus accumsan nibh, vitae interdum arcu felis quis augue. Donec a ipsum eget lacus vulputate \npharetra. Cras ac massa orci. Suspendisse vel velit vitae felis viverra placerat."
+            }
+          ],
+          "images": [
+            {
+              "exists": true
+            },
+            {
+              "exists": true
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "groupId": "A",
+          "documents": [
+            {
+              "fileName": "Take Home Document 1.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, a auctor libero facilisis id. \nDonec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna sed malesuada varius, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nInteger feugiat, augue ut hendrerit consequat, est libero volutpat justo, a scelerisque neque \nlorem nec arcu. Vestibulum euismod, risus vitae imperdiet imperdiet, velit nunc facilisis ipsum, id \ntincidunt urna lorem vel orci. Praesent tincidunt luctus massa, id imperdiet eros euismod sit \namet. Phasellus posuere sapien sed eros suscipit porttitor. Sed a sollicitudin elit. Vivamus \nultrices, massa non consectetur consequat, urna lorem volutpat risus, et bibendum lorem turpis \nid metus."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nPraesent fermentum augue eros, id sollicitudin justo pellentesque at. Sed condimentum felis ac \nmi facilisis, at feugiat lorem bibendum. Aenean rhoncus, nunc nec rutrum malesuada, leo lorem \npellentesque elit, vitae ullamcorper leo libero non tortor. Duis a nibh sed sapien lacinia interdum. \nNam sit amet malesuada velit, eget gravida turpis. Nulla facilisi. Integer vitae ex a elit pulvinar \nposuere nec ac mauris."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            },
+            {
+              "fileName": "Take Home Document 2.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, a auctor libero facilisis id. \nDonec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna sed malesuada varius, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nInteger feugiat, augue ut hendrerit consequat, est libero volutpat justo, a scelerisque neque \nlorem nec arcu. Vestibulum euismod, risus vitae imperdiet imperdiet, velit nunc facilisis ipsum, id \ntincidunt urna lorem vel orci. Praesent tincidunt luctus massa, id imperdiet eros euismod sit \namet. Phasellus posuere sapien sed eros suscipit porttitor. Sed a sollicitudin elit. Vivamus \nultrices, massa non consectetur consequat, urna lorem volutpat risus, et bibendum lorem turpis \nid metus."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nPraesent fermentum augue eros, id sollicitudin justo pellentesque at. Sed condimentum felis ac \nmi facilisis, at feugiat lorem bibendum. Aenean rhoncus, nunc nec rutrum malesuada, leo lorem \npellentesque elit, vitae ullamcorper leo libero non tortor. Duis a nibh sed sapien lacinia interdum. \nNam sit amet malesuada velit, eget gravida turpis. Nulla facilisi. Integer vitae ex a elit pulvinar \nposuere nec ac mauris."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            }
+          ],
+          "isIdentical": true
+        },
+        {
+          "groupId": "B",
+          "documents": [
+            {
+              "fileName": "Take Home Document 3.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nhendrerit luctus, mauris nisl dignissim ex, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eleifend eros cursus sed. Cras imperdiet volutpat leo, a auctor libero facilisis \nid. Donec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus vel lacus est."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris nisl ex dignissim, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eros eleifend cursus a. Cras volutpat leo imperdiet, a auctor libero facilisis id. \nDonec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            }
+          ],
+          "isIdentical": false
+        },
+        {
+          "groupId": "C",
+          "documents": [
+            {
+              "fileName": "Take Home Document 4.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Enum volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris abri ex dignissim, at dapibus risus lorem sit amet odio. Mauris interdum \nsuscipit sapien, in eros eleifend cursus a. Cras volutpat leo imperdiet, a auctor libero facilisis id. \nDonec sed libero ultrices. Aliquam erat volutpat. Sed tincidunt, magna sed varius malesuada, \nlectus lacus convallis lectus, vitae tristique purus est vel lacus."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ultricies, metus sit amet \nluctus hendrerit, mauris dignissim nisl ex, at dapibus risus lorem sit amet odio. Mauris suscipit \ninterdum sapien, in eleifend eros cursus a. Cras volutpat imperdiet leo, libero auctor facilisis a \nid. Donec sed ultrices libero. Aliquam erat volutpat. Sed tincidunt, magna malesuada sed varius, \nlectus lacus convallis lectus, vitae purus tristique est vel lacus."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            }
+          ],
+          "isIdentical": false
+        },
+        {
+          "groupId": "D",
+          "documents": [
+            {
+              "fileName": "Take Home Document 5.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Sed sed risus id libero \nmollis ultricies. In hac habitasse platea dictumst. Vivamus consectetur, magna non dictum \ntempus, arcu risus volutpat justo, sed dignissim erat libero vel mauris. Aliquam id hendrerit nibh, \nvel elementum massa. Integer sagittis, tortor a interdum sagittis, orci dui scelerisque orci, at \nrhoncus mauris erat vitae nisi."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel fermentum velit. Integer \ncommodo, arcu dignissim congue consequat, diam ante tempus odio, id lobortis orci nunc ut mi. \nFusce vel urna eget nisl maximus cursus. Proin suscipit, nibh id vulputate bibendum, enim \nlectus tempus nibh, vitae dictum odio risus vitae dolor. Sed non dolor urna. Suspendisse vitae \naugue faucibus, laoreet velit vitae, commodo justo."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam hendrerit, nisl sit amet porta \nultrices, risus urna porttitor enim, at aliquam massa velit sed orci. Nunc venenatis diam vitae \nlibero tincidunt, in mattis nisl laoreet. Pellentesque suscipit, enim a gravida sollicitudin, risus \ntellus accumsan nibh, vitae interdum arcu felis quis augue. Donec a ipsum eget lacus vulputate \npharetra. Cras ac massa orci. Suspendisse vel velit vitae felis viverra placerat."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            },
+            {
+              "fileName": "Take Home Document 6.pdf",
+              "revisionDate": "2025-11-25",
+              "revisionNumber": "001",
+              "paragraphs": [
+                {
+                  "title": "Paragraph 1",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Sed sed risus id libero \nmollis ultricies. In hac habitasse platea dictumst. Vivamus consectetur, magna non dictum \ntempus, arcu risus volutpat justo, sed dignissim erat libero vel mauris. Aliquam id hendrerit nibh, \nvel elementum massa. Integer sagittis, tortor a interdum sagittis, orci dui scelerisque orci, at \nrhoncus mauris erat vitae nisi."
+                },
+                {
+                  "title": "Paragraph 2",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel fermentum velit. Integer \ncommodo, arcu dignissim congue consequat, diam ante tempus odio, id lobortis orci nunc ut mi. \nFusce vel urna eget nisl maximus cursus. Proin suscipit, nibh id vulputate bibendum, enim \nlectus tempus nibh, vitae dictum odio risus vitae dolor. Sed non dolor urna. Suspendisse vitae \naugue faucibus, laoreet velit vitae, commodo justo."
+                },
+                {
+                  "title": "Paragraph 3",
+                  "text": "​\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam hendrerit, nisl sit amet porta \nultrices, risus urna porttitor enim, at aliquam massa velit sed orci. Nunc venenatis diam vitae \nlibero tincidunt, in mattis nisl laoreet. Pellentesque suscipit, enim a gravida sollicitudin, risus \ntellus accumsan nibh, vitae interdum arcu felis quis augue. Donec a ipsum eget lacus vulputate \npharetra. Cras ac massa orci. Suspendisse vel velit vitae felis viverra placerat."
+                }
+              ],
+              "images": [
+                {
+                  "exists": true
+                },
+                {
+                  "exists": true
+                }
+              ]
+            }
+          ],
+          "isIdentical": true
+        }
+      ],
+      "result": {
+        "status": "undetermined",
+        "reason": "Metadata identical; combined scoring inconclusive",
+        "tiedDocuments": [
+          "Take Home Document 5.pdf",
+          "Take Home Document 6.pdf"
+        ],
+        "scoreBreakdown": {
+          "Take Home Document 1.pdf": 67.08620441417492,
+          "Take Home Document 2.pdf": 67.08620441417492,
+          "Take Home Document 3.pdf": 67.02588993705365,
+          "Take Home Document 4.pdf": 67.6503145879602,
+          "Take Home Document 5.pdf": 70.09070633624717,
+          "Take Home Document 6.pdf": 70.09070633624717
+        }
+      }
+    }
+  ]
+}
